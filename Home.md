@@ -35,3 +35,9 @@ Postgres DB
 
 
 
+Add:
+# 'check_nrpe' command definition
+define command{
+        command_name check_nrpe
+        command_line $USER1$/check_nrpe -H HOSTADDRESS$ -c $ARG1$
+}
