@@ -2,9 +2,9 @@
 ## disk
 update sda
 ## Django
-  * command line connection to postgres from Django server that requires auth and at least reads from the db.  'update command'
-  * python 'check version' command.
-  * apache config test apachectl configtest, apache version test (separate from the check http plugin)
+  * command line connection to postgres from Django server that requires auth and at least reads from the db.  'update command' -Yolman
+  * python 'check version' command. -Yolman
+  * apache config test apachectl configtest, apache version test (separate from the check http plugin) -Yolman
   
 NFS:
   * Client mount command (fstab), could r/w a file as well -Grant
