@@ -7,23 +7,23 @@ update sda
   * apache config test apachectl configtest, apache version test (separate from the check http plugin)
   
 NFS:
-  * Client mount command (fstab), could r/w a file as well
+  * Client mount command (fstab), could r/w a file as well -Grant
 
 LDAP:
-  * Configure existing or build new
-  * LDAP Security (test ldap ssl)
+  * Configure existing or build new -Fadil
+  * LDAP Security (test ldap ssl) -Fadil
 
 Service monitoring:
-   * Making sure services are running via ps (monitor for zombies)
+   * Making sure services are running via ps (monitor for zombies) -Jason
 
 Https:
-   * Monitor how many days until domain name expires
-   * Monitor how many days until ssl cert expires
+   * Monitor how many days until domain name expires - Ali
+   * Monitor how many days until ssl cert expires - Ali
    * Logging into sites via https.  (Curl)
 
 Make Sure Syslog is writing:
-   * (rsyslog)
-   * logrotate is running
+   * (rsyslog) -Jason
+   * logrotate is running -Grant
 
 
 Postgres DB
