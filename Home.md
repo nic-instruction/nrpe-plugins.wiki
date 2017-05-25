@@ -27,8 +27,8 @@ Make Sure Syslog is writing:
 
 
 Postgres DB
-  * Posgres is running (ps)
-  * script that does an update to a 'test' db
+  * Posgres is running (ps) - Jonathan
+  * script that does an update to a 'test' db - Jonnathan
   * Log shipping and replication are functioning
 
 
